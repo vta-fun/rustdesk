@@ -6,7 +6,7 @@ import java.io.InputStream
 import java.security.MessageDigest
 import java.util.Properties
 
-private const val APP_VERSION = "1.5.4"
+private const val APP_VERSION = "1.5.5"
 private const val ABI = "arm64-v8a"
 private const val LIBRARY_PATH = "lib/$ABI/"
 private const val RESOURCE_PATH = "/rustdesk/$APP_VERSION/$ABI/"
@@ -17,6 +17,7 @@ private val KNOWN_LIBAPP = mapOf(
     "fc50ade6197915566ec1191ad4102a56400dfcfbed4fcf753ff0f2c7ba7d6b9a" to "1.5.1",
     "0eeabd4dcb190425534248ecc5dede159505e9d4237c64284b2054db48a4f8f1" to "1.5.3",
     "a521b212f9d054a3db72a8f09faebcddd28697fdaccf0ea3ebef8dad697a9aa9" to "1.5.4",
+    "6fb16871897b45004fc1b4f2a8621f4b05afe87be6551d86f750e17cf7d4cdd2" to "1.5.5",
 )
 
 private fun describe(digest: String): String =
